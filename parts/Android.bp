@@ -17,6 +17,7 @@ android_app {
         "SettingsLibCollapsingToolbarBaseActivity",
         "SettingsLibMainSwitchPreference",
         "SettingsLibSettingsTheme",
+        "org.lineageos.settings.resources",
     ],
 
     optimize: {
