@@ -624,3 +624,8 @@ EXTRA_DEVICE_BRACKET := low-end
 
 # Inherit extra if exists
 $(call inherit-product-if-exists, vendor/extra/product.mk)
+
+# QTI perf (dimuat zygote ArrowOS)
+PRODUCT_BOOT_JARS += \
+    QPerformance \
+    UxPerformance
