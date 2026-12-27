@@ -28,3 +28,8 @@ genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-00/200f000.q
 
 # SDHCI
 genfscon sysfs /kernel/sdhci_msm	u:object_r:sysfs_kernel_sdhci_msm:s0
+
+# msm8953 kernel 4.19 subsys order
+genfscon sysfs /devices/platform/soc/4080000.qcom,mss/subsys0/name      u:object_r:sysfs_ssr:s0
+genfscon sysfs /devices/platform/soc/soc:qcom,kgsl-hyp/subsys1/name     u:object_r:sysfs_ssr:s0
+genfscon sysfs /devices/platform/soc/1de0000.qcom,venus/subsys4/name    u:object_r:sysfs_ssr:s0
